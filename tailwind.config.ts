@@ -7,6 +7,8 @@ const config: Config = {
     './app/**/*.{js,ts,jsx,tsx,mdx}',
     // Submodule app mounted at /projects/japanese-flashcards
     './projects/japanese-flashcard-app/app/**/*.{js,ts,jsx,tsx,mdx}',
+    // Nested submodule, mounted at /projects/japanese-flashcards/universal
+    './projects/japanese-flashcard-app/universal-flashcard-app/app/**/*.{js,ts,jsx,tsx,mdx}',
   ],
   theme: {
     extend: {
