@@ -13,6 +13,11 @@
     "skipLibCheck": true,
     "strict": true,
     "noEmit": true,
+    // The universal-flashcard-app submodule (nested inside the
+    // japanese-flashcard-app submodule) imports its own files with an
+    // explicit `.ts` extension; its own tsconfig sets this, but files reached
+    // via import are checked under *this* config, not theirs.
+    "allowImportingTsExtensions": true,
     "esModuleInterop": true,
     "module": "esnext",
     "moduleResolution": "bundler",
